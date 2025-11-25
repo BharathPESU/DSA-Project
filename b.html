@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>String methods</title>
+        <style>
+
+        </style>
+    </head>
+    <body>
+        <h1>set interval and clear interval</h1>
+        <button onclick="start()">start</button>
+        <button onclick="stop()">stop</button>
+        <p id="p1"></p>
+        <form>
+            <button onclick="func()">add</button>
+
+        </form>
+        <script>
+            let t="Ahello world";
+            console.log("charat",t.charAt(0));
+            console.log("charcodeat",t.charCodeAt(0));
+            console.log("indexof:",t.indexOf('o'));
+
+            console.log("lastindexof:",t.lastIndexOf('l'));
+            console.log("slice:",t.slice(0,3));
+            console.log("substring:",t.substring(0,3));
+            console.log("substr:",t.substr(0,3));
+
+            console.log("uppercase",t.toUpperCase());
+            console.log("lowercase:",t.toLowerCase());
+
+            let x=t.concat(" javascript");
+            console.log(x);
+            console.log("split:",t.split(" "));
+
+            function func(){
+                let a=parseInt(prompt("enter the number1:"));
+
+                let b=parseInt(prompt("enter the nummber2:"));
+                let c=a+b;
+                alert("sum:"+c);
+                confirm("are you sure!")
+            }
+            let y;
+            function start(){
+                y=setInterval(function(){
+                    document.getElementById("p1").innerHTML="good morning<br>"
+                },2000)
+            }
+            function stop(){
+
+                clearTimeout (y);
+            }
+           
+
+        </script>
+    </body>
+</html>
